@@ -1,0 +1,234 @@
+{
+  "run_ts": "2026-12-12 16:43:16",
+  "duration_ms": 4449.58,
+  "silver": {
+    "status": "ok",
+    "raw_count": 250443,
+    "valid_count": 250443,
+    "quarantined_count": 0,
+    "duplicates_removed": 0,
+    "quality_pass_rate": 100.0
+  },
+  "gold": {
+    "status": "ok",
+    "gold_tables": [
+      "gold_campaign_performance.parquet",
+      "gold_h3_geo.parquet",
+      "gold_device_hourly.parquet"
+    ],
+    "campaigns": [
+      {
+        "campaign_id": "cmp_009",
+        "campaign_name": "Zero-Fee Trading",
+        "advertiser": "Zerodha",
+        "impressions": 25171,
+        "clicks": 3452,
+        "conversions": 468,
+        "total_spend_usd": 58.22,
+        "avg_pred_ctr": 0.18027888323864763,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.71,
+        "pred_ctr_pct": 18.03
+      },
+      {
+        "campaign_id": "cmp_005",
+        "campaign_name": "Cloud AI Summit",
+        "advertiser": "Google Cloud",
+        "impressions": 25143,
+        "clicks": 3402,
+        "conversions": 480,
+        "total_spend_usd": 68.4,
+        "avg_pred_ctr": 0.17946600723859524,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.53,
+        "pred_ctr_pct": 17.95
+      },
+      {
+        "campaign_id": "cmp_006",
+        "campaign_name": "Battle Royale Season 9",
+        "advertiser": "Krafton",
+        "impressions": 25137,
+        "clicks": 3358,
+        "conversions": 459,
+        "total_spend_usd": 25.73,
+        "avg_pred_ctr": 0.18110828857858932,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.36,
+        "pred_ctr_pct": 18.11
+      },
+      {
+        "campaign_id": "cmp_008",
+        "campaign_name": "IPL Fantasy League",
+        "advertiser": "Dream11",
+        "impressions": 25126,
+        "clicks": 3282,
+        "conversions": 445,
+        "total_spend_usd": 38.86,
+        "avg_pred_ctr": 0.16993102443683833,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.06,
+        "pred_ctr_pct": 16.99
+      },
+      {
+        "campaign_id": "cmp_010",
+        "campaign_name": "Summer Sneaker Drop",
+        "advertiser": "Nike",
+        "impressions": 25077,
+        "clicks": 3384,
+        "conversions": 471,
+        "total_spend_usd": 40.89,
+        "avg_pred_ctr": 0.17619389001874228,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.49,
+        "pred_ctr_pct": 17.62
+      },
+      {
+        "campaign_id": "cmp_003",
+        "campaign_name": "UPI Cashback Blitz",
+        "advertiser": "PhonePe",
+        "impressions": 25063,
+        "clicks": 3343,
+        "conversions": 467,
+        "total_spend_usd": 30.37,
+        "avg_pred_ctr": 0.19238077564537365,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.34,
+        "pred_ctr_pct": 19.24
+      },
+      {
+        "campaign_id": "cmp_001",
+        "campaign_name": "Diwali Mega Sale",
+        "advertiser": "Flipkart",
+        "impressions": 25059,
+        "clicks": 3451,
+        "conversions": 478,
+        "total_spend_usd": 33.89,
+        "avg_pred_ctr": 0.18132130132886387,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.77,
+        "pred_ctr_pct": 18.13
+      },
+      {
+        "campaign_id": "cmp_002",
+        "campaign_name": "Prime Video Originals",
+        "advertiser": "Amazon",
+        "impressions": 25020,
+        "clicks": 3324,
+        "conversions": 457,
+        "total_spend_usd": 43.75,
+        "avg_pred_ctr": 0.18546462869704236,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.29,
+        "pred_ctr_pct": 18.55
+      },
+      {
+        "campaign_id": "cmp_007",
+        "campaign_name": "EV Scooter Launch",
+        "advertiser": "Ola Electric",
+        "impressions": 24992,
+        "clicks": 3391,
+        "conversions": 461,
+        "total_spend_usd": 48.82,
+        "avg_pred_ctr": 0.19335961267605634,
+        "fraud_events": 0,
+        "actual_ctr_pct": 13.57,
+        "pred_ctr_pct": 19.34
+      },
+      {
+        "campaign_id": "cmp_004",
+        "campaign_name": "10-Min Grocery Drop",
+        "advertiser": "Zepto",
+        "impressions": 24655,
+        "clicks": 3456,
+        "conversions": 489,
+        "total_spend_usd": 38.4,
+        "avg_pred_ctr": 0.19216444818495235,
+        "fraud_events": 0,
+        "actual_ctr_pct": 14.02,
+        "pred_ctr_pct": 19.22
+      }
+    ],
+    "top_h3": [
+      {
+        "h3_index": "87608b56affffff",
+        "city": "Mumbai",
+        "impressions": 2191,
+        "clicks": 269,
+        "total_spend_usd": 3.58,
+        "actual_ctr_pct": 12.28
+      },
+      {
+        "h3_index": "873da18d9ffffff",
+        "city": "Delhi NCR",
+        "impressions": 2091,
+        "clicks": 284,
+        "total_spend_usd": 3.55,
+        "actual_ctr_pct": 13.58
+      },
+      {
+        "h3_index": "873da1153ffffff",
+        "city": "Delhi NCR",
+        "impressions": 2056,
+        "clicks": 284,
+        "total_spend_usd": 3.54,
+        "actual_ctr_pct": 13.81
+      },
+      {
+        "h3_index": "87608b54dffffff",
+        "city": "Mumbai",
+        "impressions": 1748,
+        "clicks": 221,
+        "total_spend_usd": 2.94,
+        "actual_ctr_pct": 12.64
+      },
+      {
+        "h3_index": "87608b085ffffff",
+        "city": "Mumbai",
+        "impressions": 1702,
+        "clicks": 197,
+        "total_spend_usd": 2.7,
+        "actual_ctr_pct": 11.57
+      },
+      {
+        "h3_index": "873da1174ffffff",
+        "city": "Delhi NCR",
+        "impressions": 1690,
+        "clicks": 221,
+        "total_spend_usd": 2.91,
+        "actual_ctr_pct": 13.08
+      },
+      {
+        "h3_index": "8761892e9ffffff",
+        "city": "Bengaluru",
+        "impressions": 1690,
+        "clicks": 231,
+        "total_spend_usd": 2.9,
+        "actual_ctr_pct": 13.67
+      },
+      {
+        "h3_index": "87608b569ffffff",
+        "city": "Mumbai",
+        "impressions": 1682,
+        "clicks": 211,
+        "total_spend_usd": 2.71,
+        "actual_ctr_pct": 12.54
+      },
+      {
+        "h3_index": "8760885a5ffffff",
+        "city": "Pune",
+        "impressions": 1674,
+        "clicks": 225,
+        "total_spend_usd": 2.9,
+        "actual_ctr_pct": 13.44
+      },
+      {
+        "h3_index": "87608b0b4ffffff",
+        "city": "Mumbai",
+        "impressions": 1670,
+        "clicks": 226,
+        "total_spend_usd": 2.86,
+        "actual_ctr_pct": 13.53
+      }
+    ]
+  }
+}
